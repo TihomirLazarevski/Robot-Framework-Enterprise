@@ -1,8 +1,8 @@
-name: Robot QA
+﻿name: Robot QA
 on: [push, pull_request, workflow_dispatch]
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,3 +20,4 @@ jobs:
         with:
           name: robot-results
           path: results/
+
