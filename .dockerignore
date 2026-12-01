@@ -1,0 +1,7 @@
+.git
+.venv
+results
+**/__pycache__
+*.sqlite
+.env
+.idea
